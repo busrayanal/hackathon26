@@ -109,7 +109,22 @@ window.HACKATECH = {
       ],
       photo: "assets/jury/aykut-tasdelen.jpg"
     },
-    {},
+    {
+      name: "Ömer Kılıç",
+      role: { tr: "Kurucu Başkan", en: "Founding Chairman" },
+      org: "KamuYZ · Kamu Yapay Zeka Yönetişim Derneği",
+      bio: {
+        tr: "Kamuda yapay zekânın etik ve etkin kullanımı için çalışıyor. 10 yılı aşkın e-Devlet proje deneyimi var; NudgeLab ve aantbee'nin kurucusu.",
+        en: "Works on the ethical and effective use of AI in the public sector. Has 10+ years of e-Government project experience; founder of NudgeLab and aantbee."
+      },
+      tags: [
+        { tr: "Yapay Zeka", en: "Artificial Intelligence" },
+        { tr: "e-Devlet", en: "e-Government" },
+        { tr: "Dijital Dönüşüm", en: "Digital Transformation" },
+        { tr: "Akıllı Şehirler", en: "Smart Cities" }
+      ],
+      photo: "assets/jury/omer-kilic.jpg"
+    },
     {}
   ],
 
