@@ -69,9 +69,7 @@ window.HACKATECH = {
       },
       tags: [
         { tr: "Yapay Zeka", en: "Artificial Intelligence" },
-        { tr: "Örüntü Tanıma", en: "Pattern Recognition" },
-        { tr: "Sinir Ağları", en: "Neural Networks" },
-        { tr: "Bulanık Sistemler", en: "Fuzzy Systems" }
+        { tr: "Makine Öğrenmesi", en: "Machine Learning" }
       ],
       photo: "assets/jury/ahmet-baran.jpg"
     },
@@ -84,9 +82,8 @@ window.HACKATECH = {
         en: "Has published 1,000+ software training videos on YouTube and Udemy since 2014. Author of \"Bir Yazılımcının Yol Haritası\" (A Developer's Roadmap)."
       },
       tags: [
-        { tr: "1000+ Eğitim Videosu", en: "1,000+ Tutorials" },
-        { tr: "C# · .NET", en: "C# · .NET" },
-        { tr: "SQL", en: "SQL" }
+        { tr: "Yazılım Eğitimi", en: "Software Education" },
+        { tr: "C# · .NET", en: "C# · .NET" }
       ],
       photo: "assets/jury/murat-yucedag.jpg",
       // Fotoğrafta yüzün konumu (yatay% dikey%) ve yakınlaştırma oranı
@@ -103,9 +100,7 @@ window.HACKATECH = {
       },
       tags: [
         { tr: "Yapay Zeka", en: "Artificial Intelligence" },
-        { tr: "Veri Analitiği", en: "Data Analytics" },
-        { tr: "C# · .NET", en: "C# · .NET" },
-        { tr: "ROS", en: "ROS" }
+        { tr: "Yazılım Mimarisi", en: "Software Architecture" }
       ],
       photo: "assets/jury/aykut-tasdelen.jpg"
     },
@@ -118,10 +113,8 @@ window.HACKATECH = {
         en: "Works on the ethical and effective use of AI in the public sector. Has 10+ years of e-Government project experience; founder of NudgeLab and aantbee."
       },
       tags: [
-        { tr: "Yapay Zeka", en: "Artificial Intelligence" },
-        { tr: "e-Devlet", en: "e-Government" },
-        { tr: "Dijital Dönüşüm", en: "Digital Transformation" },
-        { tr: "Akıllı Şehirler", en: "Smart Cities" }
+        { tr: "Yapay Zeka Yönetişimi", en: "AI Governance" },
+        { tr: "Girişimcilik", en: "Entrepreneurship" }
       ],
       photo: "assets/jury/omer-kilic.jpg"
     },
