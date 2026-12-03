@@ -93,7 +93,22 @@ window.HACKATECH = {
       photoFocus: "51% 41%",
       photoZoom: 2.4
     },
-    {},
+    {
+      name: "Aykut Taşdelen",
+      role: { tr: "Kurucu · Eğitmen", en: "Founder · Instructor" },
+      org: "Quantum Akademi",
+      bio: {
+        tr: "2002'den bu yana kurumsal yazılım eğitimleri veriyor. 7 kez Microsoft MVP ödülü aldı, programlama üzerine 12 kitap yazdı.",
+        en: "Has been delivering corporate software training since 2002. Seven-time Microsoft MVP and author of 12 books on programming."
+      },
+      tags: [
+        { tr: "Yapay Zeka", en: "Artificial Intelligence" },
+        { tr: "Veri Analitiği", en: "Data Analytics" },
+        { tr: "C# · .NET", en: "C# · .NET" },
+        { tr: "ROS", en: "ROS" }
+      ],
+      photo: "assets/jury/aykut-tasdelen.jpg"
+    },
     {},
     {}
   ],
