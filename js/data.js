@@ -118,7 +118,20 @@ window.HACKATECH = {
       ],
       photo: "assets/jury/omer-kilic.jpg"
     },
-    {}
+    {
+      name: "Alican Tarım",
+      role: { tr: "Kurucu · Ürün Geliştirici", en: "Founder · Product Developer" },
+      org: "QuantumCode Software Technologies",
+      bio: {
+        tr: "Startup'lar ve işletmeler için gelir odaklı mobil uygulamalar geliştiren bir ekibe liderlik ediyor. Mobil ürün yönetimi ve App Store Optimizasyonu (ASO) alanında uzman.",
+        en: "Leads a team building revenue-focused mobile apps for startups and businesses. Specialist in mobile product management and App Store Optimization (ASO)."
+      },
+      tags: [
+        { tr: "Mobil Ürün", en: "Mobile Product" },
+        { tr: "MVP Geliştirme", en: "MVP Development" }
+      ],
+      photo: "assets/jury/alican-tarim.jpg"
+    }
   ],
 
   // Sponsorlar. Logo eklemek için logo: "assets/logo.png" yaz, yoksa ismi yazı olarak gösterilir.
