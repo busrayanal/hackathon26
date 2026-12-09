@@ -135,9 +135,15 @@ window.HACKATECH = {
   ],
 
   // Sponsorlar. Logo eklemek için logo: "assets/logo.png" yaz, yoksa ismi yazı olarak gösterilir.
+  // map: "Ad Erzincan" yazılırsa kart tıklanınca Google Haritalar'da konumu açar.
   sponsors: [
     { name: "Red Bull", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", url: "" },
-    { name: "Özdiyar", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", url: "" }
+    { name: "Özdiyar", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", url: "" },
+    { name: "Kızılay", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", map: "Kızılay Erzincan" },
+    { name: "Sesame", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", map: "Sesame Erzincan" },
+    { name: "Komagene Çiğköfte", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", map: "Komagene Çiğköfte Erzincan" },
+    { name: "Cepaks", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", map: "Cepaks Erzincan" },
+    { name: "Öz İstanbul Kırpidesi", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", map: "Öz İstanbul Kırpidesi Erzincan" }
   ],
 
   // Ana sayfanın altındaki kayan logo şeridi

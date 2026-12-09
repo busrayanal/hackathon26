@@ -1845,6 +1845,17 @@ html:not(.gsap) .marquee-inner { animation: marquee 40s linear infinite; }
   transition: filter 0.4s, opacity 0.4s;
 }
 .sponsor:hover img { filter: none; opacity: 1; }
+.sponsor-map-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--muted, rgba(255, 255, 255, 0.6));
+  transition: color 0.3s;
+}
+.sponsor-map-text svg { width: 15px; height: 15px; color: var(--accent); transition: transform 0.3s; }
+.sponsor.has-map:hover .sponsor-map-text { color: var(--text); }
+.sponsor.has-map:hover .sponsor-map-text svg { transform: translateY(-3px); }
 .tier {
   font-family: var(--font-mono);
   font-size: 0.7rem;

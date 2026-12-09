@@ -227,10 +227,11 @@
   function renderSponsors() {
     const grid = $("#sponsorGrid");
     D.sponsors.forEach((s) => {
-      const card = make(s.url ? "a" : "article", "card sponsor tilt");
+      const href = s.map ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.map)}` : s.url;
+      const card = make(href ? "a" : "article", "card sponsor tilt");
       card.setAttribute("data-reveal", "");
-      if (s.url) {
-        card.href = s.url;
+      if (href) {
+        card.href = href;
         card.target = "_blank";
         card.rel = "noopener";
       }
@@ -244,6 +245,12 @@
         card.append(make("span", "sponsor-word", s.name));
       }
       if (s.tier) card.append(bi(make("span", "tier"), s.tier));
+      if (s.map) {
+        card.classList.add("has-map");
+        const loc = make("span", "sponsor-map-text", ICON.pin);
+        loc.append(bi(make("span"), { tr: "Erzincan · Konumu gör", en: "Erzincan · View on map" }));
+        card.append(loc);
+      }
       grid.append(card);
     });
 
