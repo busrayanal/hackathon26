@@ -143,7 +143,9 @@ window.HACKATECH = {
     { name: "Sesame", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", url: "" },
     { name: "Komagene Çiğköfte", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", url: "" },
     { name: "Cepaks", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", url: "" },
-    { name: "Öz İstanbul Kırpidesi", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", url: "" }
+    { name: "Öz İstanbul Kırpidesi", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", url: "" },
+    { name: "Run Wolf", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", url: "" },
+    { name: "Lunaro", tier: { tr: "Sponsor", en: "Sponsor" }, logo: "", url: "" }
   ],
 
   // Ana sayfanın altındaki kayan logo şeridi
