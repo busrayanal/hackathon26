@@ -22,7 +22,7 @@
 
 ## Türkçe
 
-**Hackathon’26**, Google Developer Groups on Campus Erzincan Binali Yıldırım Üniversitesi'nin düzenlediği yapay zeka hackathonunun tanıtım sitesi. Etkinlik 14–15 Aralık 2026'da Erzincan'da; ilk gün Milli Teknoloji Atölyesi'nde 12 saatlik geliştirme (10.00–22.00), ikinci gün Erdoğan Büyükkasap Kongre Merkezi'nde sunumlar ve ödül töreni.
+**Hackathon’26**, Google Developer Groups on Campus Erzincan Binali Yıldırım Üniversitesi'nin düzenlediği hackathonun tanıtım sitesi. Etkinlik 14–15 Aralık 2026'da Erzincan'da; ilk gün Milli Teknoloji Atölyesi'nde 12 saatlik geliştirme (10.00–22.00), ikinci gün Erdoğan Büyükkasap Kongre Merkezi'nde sunumlar ve ödül töreni.
 
 🔗 **Canlı site:** [busrayanal.github.io/hackathon26](https://busrayanal.github.io/hackathon26/)
 
@@ -101,7 +101,7 @@ Site GitHub Pages ile `main` dalının kök klasöründen yayınlanıyor; `main`
 
 ## English
 
-**Hackathon’26** is the website of an AI hackathon organized by Google Developer Groups on Campus Erzincan Binali Yıldırım University. The event takes place in Erzincan, Türkiye on December 14–15, 2026: ten hours of building at the National Technology Workshop on day one, then presentations and the award ceremony at Erdoğan Büyükkasap Congress Center on day two.
+**Hackathon’26** is the website of a hackathon organized by Google Developer Groups on Campus Erzincan Binali Yıldırım University. The event takes place in Erzincan, Türkiye on December 14–15, 2026: ten hours of building at the National Technology Workshop on day one, then presentations and the award ceremony at Erdoğan Büyükkasap Congress Center on day two.
 
 🔗 **Live site:** [busrayanal.github.io/hackathon26](https://busrayanal.github.io/hackathon26/)
 

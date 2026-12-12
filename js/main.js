@@ -497,9 +497,6 @@
       n.innerHTML = n.getAttribute(next === "en" ? "data-en" : "data-tr");
     });
     $$(".lang-opt").forEach((o) => o.classList.toggle("on", o.dataset.l === next));
-    document.title = next === "en"
-      ? "Hackathon’26 · AI Hackathon in Erzincan"
-      : "Hackathon’26 · Erzincan Yapay Zeka Hackathonu";
     renderMarquee();
     splitAbout();
     try { localStorage.setItem("hackatech-lang", next); } catch (e) {}
